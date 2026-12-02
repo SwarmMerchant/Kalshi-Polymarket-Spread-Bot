@@ -24,4 +24,4 @@
 ## Download & Releases
 
 Ready to start monitoring spreads? Head over to the [Releases](../../releases) page to download the latest version of the bot and get started. Make sure to use your free 7-day trial key provided above to activate full features upon your first launch.
-                                                              
+                                                               
